@@ -1,0 +1,5 @@
+BOT_TOKEN=123456:your-token-from-BotFather
+# Your Telegram user ID(s), comma separated. Get yours from @userinfobot
+ADMIN_IDS=123456789
+# On Railway, mount a volume at /data and set this so points survive redeploys
+DB_PATH=/data/bot.db
