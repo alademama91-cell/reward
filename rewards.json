@@ -1,0 +1,6 @@
+[
+  {"id": "badge", "name": "🏅 Exclusive VIP Badge", "cost": 100},
+  {"id": "early", "name": "⏰ Early Access Pass", "cost": 300},
+  {"id": "discount", "name": "🏷️ 10% Partner Discount Code", "cost": 500},
+  {"id": "gift", "name": "🎁 Mystery Gift", "cost": 1000}
+]
